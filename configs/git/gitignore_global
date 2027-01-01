@@ -1,9 +1,8 @@
 *~
 .DS_Store
-# .claude はどの階層でも無視する（スラッシュを含むパターンは
+# .claude の個人用設定だけをどの階層でも無視する（スラッシュを含むパターンは
 # ルートにアンカーされるため **/ を付けてネスト対応にする）
-**/.claude/*
-!**/.claude/commands/
+**/.claude/settings.local.json
 
 # Firebase CLI runtime logs & cache
 *-debug.log

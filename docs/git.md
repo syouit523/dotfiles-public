@@ -72,5 +72,5 @@
 全リポジトリ共通で無視されるパターン(`core.excludesFile`):
 
 - `*~`、`.DS_Store`
-- `**/.claude/*`(ただし `**/.claude/commands/` は除外しない)
+- `**/.claude/settings.local.json`(`.claude` 配下で無視するのは個人用設定だけ。`skills/` や `settings.json` などは無視しない)
 - Firebase CLI のログ / キャッシュ(`*-debug.log`、`.firebase/`)

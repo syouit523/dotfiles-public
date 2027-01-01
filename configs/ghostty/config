@@ -7,6 +7,11 @@
 # Nerd Font が必要（starship, p10k, powerlevel10k のアイコンを表示するため）
 # Brewfile の `font-hack-nerd-font` でインストール済みのものを使用
 font-family = "Hack Nerd Font Mono"
+# 日本語用のフォールバックを明示する。
+# 指定しないと OS 任せのフォールバックになり、ウィンドウを長時間開いたままにすると
+# 日本語だけ別の文字の形で描かれることがある（文字データは正常で、描画だけが化ける）。
+# BIZ UDGothic は macOS に入っている等幅の日本語フォント。
+font-family = "BIZ UDGothic"
 font-size = 13
 
 # ============================================
